@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apply CFTV — Especialistas em câmeras de segurança e controle de acesso em Rio de Janeiro. +20 anos de experiência. Projetos a partir de 32 câmeras." />
+  <meta name="keywords" content="CFTV, câmeras de segurança, controle de acesso, reconhecimento facial, Rio de Janeiro, segurança eletrônica" />
+  <title>Apply CFTV | Segurança Inteligente</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="nav__logo">
+        <span class="logo__icon"><i class="fa-solid fa-shield-halved"></i></span>
+        <span class="logo__text">Apply<span class="logo__accent">CFTV</span></span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#servicos" class="nav__link">Serviços</a></li>
+        <li><a href="#tecnologia" class="nav__link">Tecnologia</a></li>
+        <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#blog" class="nav__link">Blog</a></li>
+      </ul>
+
+      <a href="#contato" class="btn btn--primary nav__cta">Fale Conosco</a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero__grid-overlay"></div>
+
+      <div class="hero__content container">
+        <div class="hero__badge">
+          <span class="badge__dot"></span>
+          +20 Anos Protegendo Empresas no Rio de Janeiro
+        </div>
+        <h1 class="hero__title">
+          Segurança Inteligente<br/>
+          <span class="hero__title--accent">Para Quem Não Pode Falhar</span>
+        </h1>
+        <p class="hero__subtitle">
+          Câmeras de segurança, reconhecimento facial e controle de acesso para empresas, condomínios e escolas. Tecnologia de ponta com suporte especializado.
+        </p>
+        <div class="hero__actions">
+          <a href="#contato" class="btn btn--primary btn--lg">
+            <i class="fa-solid fa-arrow-right"></i> Solicitar Projeto
+          </a>
+          <a href="#servicos" class="btn btn--ghost btn--lg">
+            Conheça Nossos Serviços
+          </a>
+        </div>
+        <div class="hero__clients">
+          <span>Atendemos</span>
+          <div class="client__pills">
+            <span class="pill">Empresas</span>
+            <span class="pill">Condomínios</span>
+            <span class="pill">Escolas</span>
+            <span class="pill">Restaurantes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint">
+        <div class="scroll__line"></div>
+        <span>scroll</span>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat__item">
+            <span class="stat__number" data-target="20">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Anos de Experiência</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat__item">
+            <span class="stat__number" data-target="500">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Clientes Atendidos</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat__item">
+            <span class="stat__number" data-target="12000">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Câmeras Instaladas</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat__item">
+            <span class="stat__number" data-target="24">0</span><span class="stat__suffix">h</span>
+            <span class="stat__label">Suporte Técnico</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="services section" id="servicos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">O Que Fazemos</span>
+          <h2 class="section__title">Soluções Completas em<br/><span class="text--accent">Segurança Eletrônica</span></h2>
+          <p class="section__desc">Atuamos com projetos de médio e grande porte — a partir de 32 câmeras — com foco total em resultados e durabilidade.</p>
+        </div>
+
+        <div class="services__grid">
+          <div class="service__card" data-aos="fade-up">
+            <div class="service__icon-wrap service__icon-wrap--blue">
+              <i class="fa-solid fa-camera"></i>
+            </div>
+            <h3 class="service__title">Projetos & Instalação</h3>
+            <p class="service__desc">Execução completa de projetos de CFTV de médio porte (32+ câmeras) e grande porte (150+ câmeras), com planejamento técnico detalhado.</p>
+            <ul class="service__features">
+              <li><i class="fa-solid fa-check"></i> Levantamento técnico in loco</li>
+              <li><i class="fa-solid fa-check"></i> Projeto personalizado</li>
+              <li><i class="fa-solid fa-check"></i> Instalação certificada</li>
+              <li><i class="fa-solid fa-check"></i> Configuração e treinamento</li>
+            </ul>
+            <a href="#contato" class="service__link">Solicitar orçamento <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service__card service__card--featured" data-aos="fade-up" data-aos-delay="100">
+            <div class="service__badge">Mais Solicitado</div>
+            <div class="service__icon-wrap service__icon-wrap--cyan">
+              <i class="fa-solid fa-key"></i>
+            </div>
+            <h3 class="service__title">Controle de Acesso</h3>
+            <p class="service__desc">Sistemas avançados de controle de acesso com reconhecimento facial, biometria e cartão RFID integrados ao seu CFTV.</p>
+            <ul class="service__features">
+              <li><i class="fa-solid fa-check"></i> Reconhecimento facial com IA</li>
+              <li><i class="fa-solid fa-check"></i> Integração com catracas</li>
+              <li><i class="fa-solid fa-check"></i> Controle por horário e perfil</li>
+              <li><i class="fa-solid fa-check"></i> Relatórios em tempo real</li>
+            </ul>
+            <a href="#contato" class="service__link">Solicitar orçamento <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service__card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service__icon-wrap service__icon-wrap--purple">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <h3 class="service__title">Manutenção</h3>
+            <p class="service__desc">Planos de manutenção preventiva e corretiva para garantir que seu sistema opere com máxima performance continuamente.</p>
+            <ul class="service__features">
+              <li><i class="fa-solid fa-check"></i> Manutenção preventiva</li>
+              <li><i class="fa-solid fa-check"></i> Atendimento emergencial</li>
+              <li><i class="fa-solid fa-check"></i> SLA garantido por contrato</li>
+              <li><i class="fa-solid fa-check"></i> Relatório técnico mensal</li>
+            </ul>
+            <a href="#contato" class="service__link">Solicitar orçamento <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <div class="service__card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service__icon-wrap service__icon-wrap--green">
+              <i class="fa-solid fa-handshake"></i>
+            </div>
+            <h3 class="service__title">Locação de Equipamentos</h3>
+            <p class="service__desc">Locação de sistemas de segurança com capital próprio — sem burocracia, com equipamentos de última geração sempre atualizados.</p>
+            <ul class="service__features">
+              <li><i class="fa-solid fa-check"></i> Equipamentos de última geração</li>
+              <li><i class="fa-solid fa-check"></i> Sem investimento inicial alto</li>
+              <li><i class="fa-solid fa-check"></i> Manutenção inclusa</li>
+              <li><i class="fa-solid fa-check"></i> Atualização tecnológica contínua</li>
+            </ul>
+            <a href="#contato" class="service__link">Solicitar orçamento <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TECNOLOGIA ===== -->
+    <section class="tech section" id="tecnologia">
+      <div class="tech__bg"></div>
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Tecnologia</span>
+          <h2 class="section__title">Inovação que<br/><span class="text--accent">Protege de Verdade</span></h2>
+          <p class="section__desc">Trabalhamos com as mais modernas tecnologias do mercado para entregar sistemas robustos, inteligentes e escaláveis.</p>
+        </div>
+
+        <div class="tech__grid">
+          <div class="tech__card" data-aos="fade-up">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-cloud"></i>
+            </div>
+            <h3>Cloud Monitoring 2.0</h3>
+            <p>Acesse suas câmeras em tempo real de qualquer lugar do mundo com segurança e criptografia ponta a ponta.</p>
+            <span class="tech__tag">Nuvem Segura</span>
+          </div>
+
+          <div class="tech__card tech__card--highlight" data-aos="fade-up" data-aos-delay="80">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3>Reconhecimento Facial com IA</h3>
+            <p>Identificação instantânea de rostos com inteligência artificial. Acesso automático, log de entradas e alerta de suspeitos.</p>
+            <span class="tech__tag">Inteligência Artificial</span>
+          </div>
+
+          <div class="tech__card" data-aos="fade-up" data-aos-delay="160">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <h3>Full Color Technology</h3>
+            <p>Câmeras que enxergam em ambientes escuros como se fosse dia, com sensores ultra-sensíveis à luz.</p>
+            <span class="tech__tag">Visão Noturna</span>
+          </div>
+
+          <div class="tech__card" data-aos="fade-up" data-aos-delay="0">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-plug"></i>
+            </div>
+            <h3>PoE (Power over Ethernet)</h3>
+            <p>Um único cabo para dados e energia. Infraestrutura simplificada, instalação limpa e custo reduzido.</p>
+            <span class="tech__tag">Infraestrutura Simples</span>
+          </div>
+
+          <div class="tech__card" data-aos="fade-up" data-aos-delay="80">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>IP66 / IP67 / IK10</h3>
+            <p>Certificações internacionais de resistência a poeira, água e impactos. Câmeras que funcionam em qualquer ambiente.</p>
+            <span class="tech__tag">Alta Durabilidade</span>
+          </div>
+
+          <div class="tech__card" data-aos="fade-up" data-aos-delay="160">
+            <div class="tech__card-icon">
+              <i class="fa-solid fa-film"></i>
+            </div>
+            <h3>4K Ultra HD</h3>
+            <p>Resolução 720p, 1080p, 2K e 4K. Cada detalhe capturado com nitidez máxima para identificação precisa.</p>
+            <span class="tech__tag">Alta Resolução</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIFERENCIAIS ===== -->
+    <section class="differentials section" id="diferenciais">
+      <div class="container">
+        <div class="differentials__inner">
+          <div class="differentials__text" data-aos="fade-right">
+            <span class="section__tag">Por Que a Apply</span>
+            <h2 class="section__title">Duas Décadas de<br/><span class="text--accent">Excelência em Segurança</span></h2>
+            <p class="differentials__intro">Fundada por engenheiros em 2003, a Apply CFTV combina expertise técnica, tecnologia de ponta e relacionamento próximo com cada cliente.</p>
+            <div class="diff__items">
+              <div class="diff__item">
+                <div class="diff__icon"><i class="fa-solid fa-bolt"></i></div>
+                <div>
+                  <h4>SLA Ágil e Garantido</h4>
+                  <p>Tempos de atendimento definidos em contrato, sem surpresas.</p>
+                </div>
+              </div>
+              <div class="diff__item">
+                <div class="diff__icon"><i class="fa-solid fa-user-tie"></i></div>
+                <div>
+                  <h4>Time de Engenheiros Especializados</h4>
+                  <p>Equipe formada por profissionais com vasta experiência em segurança eletrônica.</p>
+                </div>
+              </div>
+              <div class="diff__item">
+                <div class="diff__icon"><i class="fa-solid fa-coins"></i></div>
+                <div>
+                  <h4>Capital Próprio para Locação</h4>
+                  <p>Solidez financeira que nos permite oferecer locação sem dependência de financiadores externos.</p>
+                </div>
+              </div>
+              <div class="diff__item">
+                <div class="diff__icon"><i class="fa-solid fa-handshake-simple"></i></div>
+                <div>
+                  <h4>Soluções Personalizadas</h4>
+                  <p>Cada projeto é desenhado sob medida para as necessidades específicas do seu negócio.</p>
+                </div>
+              </div>
+            </div>
+            <a href="#contato" class="btn btn--primary btn--lg mt-4">Quero um Projeto Personalizado</a>
+          </div>
+
+          <div class="differentials__visual" data-aos="fade-left">
+            <div class="visual__card visual__card--main">
+              <div class="visual__header">
+                <div class="visual__dot visual__dot--green"></div>
+                <span>Sistema Ativo</span>
+                <span class="visual__live">● LIVE</span>
+              </div>
+              <div class="camera__grid">
+                <div class="camera__feed camera__feed--1">
+                  <span class="cam__label">CAM 01 — Entrada Principal</span>
+                  <div class="cam__overlay cam__overlay--detect">
+                    <div class="face__box"></div>
+                    <span class="detect__label">✓ Identificado</span>
+                  </div>
+                </div>
+                <div class="camera__feed camera__feed--2">
+                  <span class="cam__label">CAM 02 — Corredor A</span>
+                </div>
+                <div class="camera__feed camera__feed--3">
+                  <span class="cam__label">CAM 03 — Estacionamento</span>
+                </div>
+                <div class="camera__feed camera__feed--4">
+                  <span class="cam__label">CAM 04 — Sala Servidores</span>
+                </div>
+              </div>
+              <div class="visual__stats">
+                <div class="v__stat"><i class="fa-solid fa-video"></i> 48 câmeras ativas</div>
+                <div class="v__stat"><i class="fa-solid fa-circle-check"></i> Sem alertas</div>
+                <div class="v__stat"><i class="fa-solid fa-cloud-arrow-up"></i> Cloud sync</div>
+              </div>
+            </div>
+            <div class="visual__float visual__float--tl">
+              <i class="fa-solid fa-lock"></i>
+              <span>Criptografia<br/>AES-256</span>
+            </div>
+            <div class="visual__float visual__float--br">
+              <i class="fa-solid fa-satellite-dish"></i>
+              <span>Monitoramento<br/>24/7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SEGMENTOS ===== -->
+    <section class="segments section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Quem Atendemos</span>
+          <h2 class="section__title">Especialistas em<br/><span class="text--accent">Projetos Corporativos</span></h2>
+          <p class="section__desc">Não atendemos residências unifamiliares. Somos especialistas em ambientes corporativos e de médio a grande porte.</p>
+        </div>
+        <div class="segments__grid">
+          <div class="segment__card" data-aos="zoom-in">
+            <i class="fa-solid fa-building"></i>
+            <h4>Empresas</h4>
+            <p>Escritórios, galpões e sedes corporativas</p>
+          </div>
+          <div class="segment__card" data-aos="zoom-in" data-aos-delay="80">
+            <i class="fa-solid fa-building-columns"></i>
+            <h4>Condomínios</h4>
+            <p>Residenciais e comerciais de qualquer porte</p>
+          </div>
+          <div class="segment__card" data-aos="zoom-in" data-aos-delay="160">
+            <i class="fa-solid fa-school"></i>
+            <h4>Escolas</h4>
+            <p>Instituições de ensino e universidades</p>
+          </div>
+          <div class="segment__card" data-aos="zoom-in" data-aos-delay="240">
+            <i class="fa-solid fa-utensils"></i>
+            <h4>Restaurantes</h4>
+            <p>Estabelecimentos gastronômicos e redes</p>
+          </div>
+        </div>
+        <div class="segments__note">
+          <i class="fa-solid fa-circle-info"></i>
+          Atendemos projetos a partir de <strong>32 câmeras</strong>. Para projetos maiores (150+ câmeras), temos equipes dedicadas.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="faq__inner">
+          <div class="faq__heading">
+            <span class="section__tag">FAQ</span>
+            <h2 class="section__title">Perguntas<br/><span class="text--accent">Frequentes</span></h2>
+            <p>Tire suas dúvidas sobre nossos serviços e forma de trabalho.</p>
+            <a href="#contato" class="btn btn--outline mt-4">Tenho outra dúvida</a>
+          </div>
+          <div class="faq__list">
+            <div class="faq__item" data-aos="fade-up">
+              <button class="faq__question">
+                Quais são os diferenciais da Apply CFTV?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Combinamos +20 anos de expertise técnica com tecnologia de ponta. Nosso diferencial está no SLA ágil, na equipe de engenheiros especializados, na solidez financeira (usamos capital próprio para locações) e em soluções genuinamente personalizadas para cada cliente.</p>
+              </div>
+            </div>
+            <div class="faq__item" data-aos="fade-up" data-aos-delay="60">
+              <button class="faq__question">
+                A Apply atende residências?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Não atendemos residências unifamiliares. Nosso foco são empresas, condomínios comerciais e residenciais, escolas, restaurantes e estabelecimentos comerciais de médio e grande porte.</p>
+              </div>
+            </div>
+            <div class="faq__item" data-aos="fade-up" data-aos-delay="120">
+              <button class="faq__question">
+                Qual o tamanho mínimo de projeto que vocês atendem?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Somos especializados em projetos de médio porte (a partir de 32 câmeras) e grande porte (150+ câmeras). Para projetos menores, podemos indicar parceiros de confiança.</p>
+              </div>
+            </div>
+            <div class="faq__item" data-aos="fade-up" data-aos-delay="180">
+              <button class="faq__question">
+                Como funciona a locação de equipamentos?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Locamos sistemas completos de segurança com capital próprio. O cliente não precisa de grande investimento inicial, e os equipamentos são sempre atualizados. A manutenção está inclusa no plano de locação.</p>
+              </div>
+            </div>
+            <div class="faq__item" data-aos="fade-up" data-aos-delay="240">
+              <button class="faq__question">
+                A Apply tem suporte técnico emergencial?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Sim. Oferecemos planos de manutenção com SLA garantido em contrato e atendimento emergencial para clientes nos planos de suporte. Nossa equipe técnica está disponível para minimizar qualquer tempo de inatividade do sistema.</p>
+              </div>
+            </div>
+            <div class="faq__item" data-aos="fade-up" data-aos-delay="300">
+              <button class="faq__question">
+                Quais marcas e equipamentos vocês utilizam?
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq__answer">
+                <p>Trabalhamos com equipamentos de marcas líderes de mercado como Intelbras, garantindo qualidade, certificação e disponibilidade de peças. Selecionamos os equipamentos mais adequados para cada tipo de projeto.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog section" id="blog">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Blog</span>
+          <h2 class="section__title">Conteúdo sobre<br/><span class="text--accent">Segurança Eletrônica</span></h2>
+        </div>
+        <div class="blog__grid">
+          <article class="blog__card blog__card--featured" data-aos="fade-up">
+            <div class="blog__image blog__image--1">
+              <span class="blog__category">Tecnologia</span>
+            </div>
+            <div class="blog__body">
+              <time>28 Ago 2024</time>
+              <h3>Como o Equipamento de Controle de Acesso Reconhece seu Rosto?</h3>
+              <p>Entenda a tecnologia por trás do reconhecimento facial e como ela pode transformar a segurança do seu negócio.</p>
+              <a href="#contato" class="blog__link">Ler artigo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog__card" data-aos="fade-up" data-aos-delay="80">
+            <div class="blog__image blog__image--2">
+              <span class="blog__category">Segurança</span>
+            </div>
+            <div class="blog__body">
+              <time>01 Jul 2024</time>
+              <h3>Segurança de Ponta: a Chave para a Tranquilidade e Valorização do seu Patrimônio</h3>
+              <p>Investir em segurança eletrônica vai além de prevenir crimes — valoriza seu ativo.</p>
+              <a href="#contato" class="blog__link">Ler artigo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog__card" data-aos="fade-up" data-aos-delay="160">
+            <div class="blog__image blog__image--3">
+              <span class="blog__category">Educação</span>
+            </div>
+            <div class="blog__body">
+              <time>19 Jan 2024</time>
+              <h3>Câmeras nas Escolas: Uma Medida Eficiente de Segurança</h3>
+              <p>Como um sistema de CFTV bem projetado protege alunos, professores e patrimônio escolar.</p>
+              <a href="#contato" class="blog__link">Ler artigo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="blog__card" data-aos="fade-up" data-aos-delay="240">
+            <div class="blog__image blog__image--4">
+              <span class="blog__category">CFTV</span>
+            </div>
+            <div class="blog__body">
+              <time>09 Jan 2024</time>
+              <h3>6 Razões Para Pensar em um Sistema de CFTV</h3>
+              <p>Descubra os principais motivos pelos quais sua empresa precisa de câmeras de segurança profissionais.</p>
+              <a href="#contato" class="blog__link">Ler artigo <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section class="contact section" id="contato">
+      <div class="contact__bg"></div>
+      <div class="container">
+        <div class="contact__inner">
+          <div class="contact__info" data-aos="fade-right">
+            <span class="section__tag">Contato</span>
+            <h2 class="section__title">Vamos Conversar<br/>sobre seu<br/><span class="text--accent">Projeto</span></h2>
+            <p>Preencha o formulário ou entre em contato diretamente. Nossa equipe retorna em até 24 horas úteis.</p>
+
+            <div class="contact__methods">
+              <a href="tel:+552131611631" class="contact__method">
+                <div class="contact__method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="method__label">Telefone</span>
+                  <span class="method__value">(21) 3161-1631</span>
+                </div>
+              </a>
+              <a href="tel:+552134778493" class="contact__method">
+                <div class="contact__method-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="method__label">Telefone 2</span>
+                  <span class="method__value">(21) 3477-8493</span>
+                </div>
+              </a>
+              <a href="https://wa.me/5521994455475" class="contact__method contact__method--whatsapp" target="_blank" rel="noopener">
+                <div class="contact__method-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="method__label">WhatsApp</span>
+                  <span class="method__value">(21) 99445-5475</span>
+                </div>
+              </a>
+              <a href="mailto:apply@applycftv.com.br" class="contact__method">
+                <div class="contact__method-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="method__label">E-mail</span>
+                  <span class="method__value">apply@applycftv.com.br</span>
+                </div>
+              </a>
+              <div class="contact__method contact__method--address">
+                <div class="contact__method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <span class="method__label">Endereço</span>
+                  <span class="method__value">Rua Senador Dantas, 76 — 14º andar<br/>Centro, Rio de Janeiro — RJ</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap" data-aos="fade-left">
+            <form class="contact__form" id="contactForm" novalidate>
+              <h3>Solicite um Orçamento</h3>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="name">Nome completo *</label>
+                  <input type="text" id="name" name="name" placeholder="João Silva" required />
+                </div>
+                <div class="form__group">
+                  <label for="company">Empresa *</label>
+                  <input type="text" id="company" name="company" placeholder="Empresa LTDA" required />
+                </div>
+              </div>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="email">E-mail *</label>
+                  <input type="email" id="email" name="email" placeholder="joao@empresa.com.br" required />
+                </div>
+                <div class="form__group">
+                  <label for="phone">Telefone / WhatsApp *</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(21) 99999-9999" required />
+                </div>
+              </div>
+              <div class="form__group">
+                <label for="segment">Segmento</label>
+                <select id="segment" name="segment">
+                  <option value="">Selecione o segmento...</option>
+                  <option value="empresa">Empresa / Corporativo</option>
+                  <option value="condominio">Condomínio</option>
+                  <option value="escola">Escola / Instituição de Ensino</option>
+                  <option value="restaurante">Restaurante / Food Service</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="form__group">
+                <label for="cameras">Quantidade estimada de câmeras</label>
+                <select id="cameras" name="cameras">
+                  <option value="">Selecione...</option>
+                  <option value="32-60">32 a 60 câmeras</option>
+                  <option value="61-150">61 a 150 câmeras</option>
+                  <option value="150+">Mais de 150 câmeras</option>
+                </select>
+              </div>
+              <div class="form__group">
+                <label for="message">Mensagem</label>
+                <textarea id="message" name="message" rows="4" placeholder="Descreva brevemente o seu projeto ou necessidade..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <i class="fa-solid fa-paper-plane"></i> Enviar Solicitação
+              </button>
+              <p class="form__privacy">Seus dados estão protegidos. Não compartilhamos informações com terceiros.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#inicio" class="nav__logo">
+            <span class="logo__icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <span class="logo__text">Apply<span class="logo__accent">CFTV</span></span>
+          </a>
+          <p>Especialistas em câmeras de segurança e controle de acesso desde 2003. Inteligência na segurança, praticidade no dia a dia.</p>
+          <div class="footer__social">
+            <a href="https://wa.me/5521994455475" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="#servicos">Projetos & Instalação</a></li>
+            <li><a href="#servicos">Controle de Acesso</a></li>
+            <li><a href="#servicos">Manutenção</a></li>
+            <li><a href="#servicos">Locação de Equipamentos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h5>Empresa</h5>
+          <ul>
+            <li><a href="#diferenciais">Sobre a Apply</a></li>
+            <li><a href="#tecnologia">Tecnologias</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="mailto:vagas@applycftv.com.br">Trabalhe Conosco</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h5>Contato</h5>
+          <ul class="footer__contact-list">
+            <li><i class="fa-solid fa-phone"></i> (21) 3161-1631</li>
+            <li><i class="fa-solid fa-phone"></i> (21) 3477-8493</li>
+            <li><i class="fa-brands fa-whatsapp"></i> (21) 99445-5475</li>
+            <li><i class="fa-solid fa-envelope"></i> apply@applycftv.com.br</li>
+            <li><i class="fa-solid fa-location-dot"></i> Rua Senador Dantas, 76 — 14º andar, Centro — RJ</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2003 – 2024 Apply Solutions. Todos os direitos reservados.</p>
+        <p>Feito com tecnologia e dedicação no Rio de Janeiro.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/5521994455475" class="whatsapp__float" target="_blank" rel="noopener" aria-label="Fale via WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp__tooltip">Fale pelo WhatsApp</span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
